@@ -87,11 +87,11 @@
 
 ## awesome-go list
 
-* [awesome-go github地址](https://github.com/avelino/awesome-Go) ⭐ 196,387 | 🐛 101 | 🌐 Go | 📅 2026-11-27 awesome-go.com的github源码地址
+* [awesome-go github地址](https://github.com/avelino/awesome-Go) ⭐ 196,566 | 🐛 97 | 🌐 Go | 📅 2026-11-28 awesome-go.com的github源码地址
 * [awesome-go 一个更精细化项目](https://github.com/hackstoic/golang-open-source-projects) ⭐ 11,591 | 🐛 31 | 🌐 Go | 📅 2026-05-31 awesome-go的一个精细化项目，介绍更详细。本项目作为awesome-go的一个扩展
 * [gopher reading list](https://github.com/enocom/gopher-reading-list) ⭐ 8,029 | 🐛 30 | 📅 2025-11-25
 * [awesome-go 中文翻译1](https://github.com/jobbole/awesome-go-cn) ⭐ 7,379 | 🐛 15 | 📅 2024-05-22
-* [awesome-go 中文翻译2](https://github.com/yinggaozhen/awesome-go-cn) ⭐ 5,239 | 🐛 310 | 📅 2026-11-27
+* [awesome-go 中文翻译2](https://github.com/yinggaozhen/awesome-go-cn) ⭐ 5,240 | 🐛 311 | 📅 2026-11-28
 * [awesome-go 网站](https://awesome-go.com/)   收集很多go的项目，并进行了详细分类
 
 ## go存储项目
@@ -194,9 +194,9 @@
 
 ## nitro
 
-> 原 go-micro 项目变更为 asim 的个人项目，名字改为 [nitro](https://github.com/asim/nitro) ⭐ 23,075 | 🐛 5 | 🌐 Go | 📅 2026-11-25。
+> 原 go-micro 项目变更为 asim 的个人项目，名字改为 [nitro](https://github.com/asim/nitro) ⭐ 23,076 | 🐛 5 | 🌐 Go | 📅 2026-11-25。
 
-* [nitro(原go-micro)](https://github.com/asim/nitro) ⭐ 23,075 | 🐛 5 | 🌐 Go | 📅 2026-11-25
+* [nitro(原go-micro)](https://github.com/asim/nitro) ⭐ 23,076 | 🐛 5 | 🌐 Go | 📅 2026-11-25
 
 * [nitro site](https://gonitro.dev/)
 
@@ -208,18 +208,18 @@
 
 ## go-kit
 
-* [go-kit](https://github.com/go-kit/kit) ⭐ 27,400 | 🐛 62 | 🌐 Go | 📅 2024-07-19
+* [go-kit](https://github.com/go-kit/kit) ⭐ 27,399 | 🐛 61 | 🌐 Go | 📅 2024-07-19
 * [go-kit系列教程](https://juejin.im/post/5c861c93f265da2de7138615)
 * [go-kit与grpc结合开发微服务](http://www.articlechain.cn/post/46.html)
 
 ## go-zero
 
-* [go-zero github](https://github.com/zeromicro/go-zero) ⭐ 33,450 | 🐛 271 | 🌐 Go | 📅 2026-11-27
+* [go-zero github](https://github.com/zeromicro/go-zero) ⭐ 33,450 | 🐛 272 | 🌐 Go | 📅 2026-11-27
 * [go-zero doc文档](https://go-zero.dev/cn/)
 
 ## kratos
 
-* [kratos](https://github.com/go-kratos/kratos) ⭐ 26,052 | 🐛 105 | 🌐 Go | 📅 2026-11-23 bilibili开源的一套微服务框架
+* [kratos](https://github.com/go-kratos/kratos) ⭐ 26,051 | 🐛 105 | 🌐 Go | 📅 2026-11-23 bilibili开源的一套微服务框架
   * [go-kratos](https://github.com/go-kratos)
 * [kratos 官网](https://go-kratos.dev/)
   * [kratos doc文档](https://go-kratos.dev/docs/)
@@ -231,7 +231,7 @@
 
 ## Jupiter
 
-* [Jupiter](https://github.com/douyu/jupiter) ⭐ 4,568 | 🐛 18 | 🌐 Go | 📅 2026-11-24 斗鱼开源的面向服务治理的Golang微服务框架
+* [Jupiter](https://github.com/douyu/jupiter) ⭐ 4,567 | 🐛 18 | 🌐 Go | 📅 2026-11-24 斗鱼开源的面向服务治理的Golang微服务框架
 * [官网](http://jupiter.douyu.com/)
 
 ## TarsGo
@@ -268,7 +268,7 @@
 
 ## rpc
 
-* [gRPC-go](https://github.com/grpc/grpc-go) ⭐ 23,134 | 🐛 218 | 🌐 Go | 📅 2026-11-26
+* [gRPC-go](https://github.com/grpc/grpc-go) ⭐ 23,135 | 🐛 219 | 🌐 Go | 📅 2026-11-26
   * [grpc](https://github.com/grpc/)
 * [rpcx](https://github.com/smallnest/rpcx) ⭐ 8,315 | 🐛 4 | 🌐 Go | 📅 2026-09-03
   * [website](https://rpcx.io/)
@@ -276,10 +276,10 @@
 ## Go开源书籍
 
 * [Go Web编程](https://github.com/astaxie/build-web-application-with-golang) ⭐ 43,840 | 🐛 138 | 🌐 Go | 📅 2024-05-12
-* [the way to go 中文版](https://github.com/Unknwon/the-way-to-go_ZH_CN) ⭐ 34,983 | 🐛 46 | 🌐 Go | 📅 2024-08-14
+* [the way to go 中文版](https://github.com/Unknwon/the-way-to-go_ZH_CN) ⭐ 34,984 | 🐛 46 | 🌐 Go | 📅 2024-08-14
   * [看云版](https://www.kancloud.cn/kancloud/the-way-to-go/72432)
 * [Go语言高级编程](https://github.com/chai2010/advanced-go-programming-book/blob/master/SUMMARY.md) ⭐ 20,081 | 🐛 61 | 🌐 Go | 📅 2025-10-07
-* [go books集合](https://github.com/dariubs/GoBooks) ⭐ 19,804 | 🐛 1 | 🌐 Go | 📅 2026-10-14
+* [go books集合](https://github.com/dariubs/GoBooks) ⭐ 19,805 | 🐛 1 | 🌐 Go | 📅 2026-10-14
 * [go语言42章经](https://github.com/ffhelicopter/Go42) ⭐ 5,157 | 🐛 6 | 🌐 Go | 📅 2024-06-04
 * [go under the hood](https://github.com/changkun/go-under-the-hood) ⭐ 4,360 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-02
 * [Mastering Go 中文版](https://github.com/hantmac/Mastering_Go_ZH_CN) ⭐ 3,443 | 🐛 2 | 🌐 Go | 📅 2023-03-21
@@ -299,7 +299,7 @@
 
 ## Go编码规范
 
-* [the uber go style guide](https://github.com/uber-go/guide) ⭐ 17,804 | 🐛 39 | 🌐 Makefile | 📅 2026-04-15 uber go style guide
+* [the uber go style guide](https://github.com/uber-go/guide) ⭐ 17,805 | 🐛 39 | 🌐 Makefile | 📅 2026-04-15 uber go style guide
 * [awesome-go-style](https://github.com/dgryski/awesome-go-style) ⭐ 982 | 🐛 6 | 📅 2022-11-18 awesome go style
 
 ## 常见问题和错误
@@ -320,7 +320,7 @@
 
 ## Go交流社区
 
-* [Go issues](https://github.com/golang/go/issues) ⭐ 139,830 | 🐛 9,971 | 🌐 Go | 📅 2026-11-27
+* [Go issues](https://github.com/golang/go/issues) ⭐ 139,863 | 🐛 9,951 | 🌐 Go | 📅 2026-11-27
 * [GoCN社区](https://gocn.vip/)
 * [Go语言中文网](https://studygolang.com/)
 * [Golang中国](https://www.golangtc.com/)
@@ -330,30 +330,30 @@
 
 ## 其他
 
-* [go官方语言编码规范](https://github.com/golang/go/wiki/CodeReviewComments) ⭐ 139,830 | 🐛 9,971 | 🌐 Go | 📅 2026-11-27
+* [go官方语言编码规范](https://github.com/golang/go/wiki/CodeReviewComments) ⭐ 139,863 | 🐛 9,951 | 🌐 Go | 📅 2026-11-27
 
-* [Go wiki](https://github.com/golang/go/wiki) ⭐ 139,830 | 🐛 9,971 | 🌐 Go | 📅 2026-11-27
+* [Go wiki](https://github.com/golang/go/wiki) ⭐ 139,863 | 🐛 9,951 | 🌐 Go | 📅 2026-11-27
 
-* [测试工具 k6](https://github.com/grafana/k6) ⭐ 32,427 | 🐛 774 | 🌐 Go | 📅 2026-11-27
+* [测试工具 k6](https://github.com/grafana/k6) ⭐ 32,428 | 🐛 776 | 🌐 Go | 📅 2026-11-28
 
-* [Go开发关键技术指南](https://github.com/ossrs/srs/wiki/GoDevGuide) ⭐ 29,467 | 🐛 7 | 🌐 C++ | 📅 2026-11-27
+* [Go开发关键技术指南](https://github.com/ossrs/srs/wiki/GoDevGuide) ⭐ 29,470 | 🐛 7 | 🌐 C++ | 📅 2026-11-27
 
-* [List of Golang books](https://github.com/dariubs/GoBooks) ⭐ 19,804 | 🐛 1 | 🌐 Go | 📅 2026-10-14
+* [List of Golang books](https://github.com/dariubs/GoBooks) ⭐ 19,805 | 🐛 1 | 🌐 Go | 📅 2026-10-14
 
-* [Go夜读](https://github.com/talkgo/night) ⭐ 12,275 | 🐛 9 | 🌐 Go | 📅 2026-09-15
+* [Go夜读](https://github.com/talkgo/night) ⭐ 12,274 | 🐛 9 | 🌐 Go | 📅 2026-09-15
 
-* [Go 分布式事务框架 dtm](https://github.com/dtm-labs/dtm) ⭐ 10,935 | 🐛 88 | 🌐 Go | 📅 2026-01-03
+* [Go 分布式事务框架 dtm](https://github.com/dtm-labs/dtm) ⭐ 10,933 | 🐛 88 | 🌐 Go | 📅 2026-01-03
 
 * [go性能优化](https://github.com/dgryski/go-perfbook) ⭐ 10,895 | 🐛 9 | 📅 2022-01-05
   * [中文版](https://github.com/dgryski/go-perfbook/blob/master/performance-zh.md) ⭐ 10,895 | 🐛 9 | 📅 2022-01-05
 
-* [go每日一库](https://github.com/darjun/go-daily-lib) ⭐ 5,211 | 🐛 41 | 🌐 Go | 📅 2023-05-05
+* [go每日一库](https://github.com/darjun/go-daily-lib) ⭐ 5,212 | 🐛 41 | 🌐 Go | 📅 2023-05-05
 
-* [go各种自学资料总结](https://github.com/overnote/golang) ⭐ 4,469 | 🐛 0 | 🌐 Go | 📅 2026-10-20
+* [go各种自学资料总结](https://github.com/overnote/golang) ⭐ 4,470 | 🐛 0 | 🌐 Go | 📅 2026-10-20
 
 * [go-advice](https://github.com/cristaloleg/go-advice) ⭐ 3,292 | 🐛 4 | 🌐 Go | 📅 2025-08-09
 
-* [编写可维护 Go 语言代码建议](https://github.com/llitfkitfk/go-best-practice) ⭐ 2,316 | 🐛 0 | 📅 2022-08-29
+* [编写可维护 Go 语言代码建议](https://github.com/llitfkitfk/go-best-practice) ⭐ 2,317 | 🐛 0 | 📅 2022-08-29
 
 * [GCTT](https://github.com/studygolang/gctt) ⭐ 1,368 | 🐛 69 | 🌐 Shell | 📅 2024-05-28
 
@@ -386,4 +386,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

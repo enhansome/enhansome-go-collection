@@ -15,11 +15,11 @@
             "id": 21540759,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:19:08Z",
-            "open_issues": 101,
+            "last_commit": "2026-11-28T11:51:08Z",
+            "open_issues": 97,
             "owner": "avelino",
             "repo": "awesome-go",
-            "stars": 196387,
+            "stars": 196566,
             "topics": [
               "awesome",
               "awesome-list",
@@ -117,11 +117,11 @@
             "id": 193681900,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-27T05:07:06Z",
-            "open_issues": 310,
+            "last_commit": "2026-11-28T04:48:09Z",
+            "open_issues": 311,
             "owner": "yinggaozhen",
             "repo": "awesome-go-cn",
-            "stars": 5239,
+            "stars": 5240,
             "topics": [
               "awesome",
               "awesome-list",
@@ -650,7 +650,7 @@
             "open_issues": 5,
             "owner": "micro",
             "repo": "go-micro",
-            "stars": 23075,
+            "stars": 23076,
             "topics": [
               "go",
               "golang",
@@ -678,10 +678,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2024-07-19T01:40:06Z",
-            "open_issues": 62,
+            "open_issues": 61,
             "owner": "go-kit",
             "repo": "kit",
-            "stars": 27400,
+            "stars": 27399,
             "topics": [
               "go",
               "golang",
@@ -710,7 +710,7 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-27T19:53:01Z",
-            "open_issues": 271,
+            "open_issues": 272,
             "owner": "zeromicro",
             "repo": "go-zero",
             "stars": 33450,
@@ -761,7 +761,7 @@
             "open_issues": 105,
             "owner": "go-kratos",
             "repo": "kratos",
-            "stars": 26052,
+            "stars": 26051,
             "topics": [
               "ai",
               "architecture",
@@ -844,7 +844,7 @@
             "open_issues": 18,
             "owner": "douyu",
             "repo": "jupiter",
-            "stars": 4568,
+            "stars": 4567,
             "topics": [
               "douyu",
               "douyutv",
@@ -1042,10 +1042,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T05:39:27Z",
-            "open_issues": 218,
+            "open_issues": 219,
             "owner": "grpc",
             "repo": "grpc-go",
-            "stars": 23134,
+            "stars": 23135,
             "topics": [
               "dogs-over-cats",
               "giant-robots",
@@ -1132,7 +1132,7 @@
             "open_issues": 46,
             "owner": "unknwon",
             "repo": "the-way-to-go_ZH_CN",
-            "stars": 34983,
+            "stars": 34984,
             "topics": [
               "book",
               "go",
@@ -1189,7 +1189,7 @@
             "open_issues": 1,
             "owner": "dariubs",
             "repo": "GoBooks",
-            "stars": 19804,
+            "stars": 19805,
             "topics": [
               "awesome",
               "awesome-go",
@@ -1419,7 +1419,7 @@
             "open_issues": 39,
             "owner": "uber-go",
             "repo": "guide",
-            "stars": 17804,
+            "stars": 17805,
             "topics": [
               "best-practices",
               "go",
@@ -1568,10 +1568,10 @@
             "language": "Go",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T18:16:26Z",
-            "open_issues": 9971,
+            "open_issues": 9951,
             "owner": "golang",
             "repo": "go",
-            "stars": 139830,
+            "stars": 139863,
             "topics": [
               "go",
               "golang",
@@ -1594,10 +1594,10 @@
             "language": "Go",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T18:16:26Z",
-            "open_issues": 9971,
+            "open_issues": 9951,
             "owner": "golang",
             "repo": "go",
-            "stars": 139830,
+            "stars": 139863,
             "topics": [
               "go",
               "golang",
@@ -1619,11 +1619,11 @@
             "id": 54400687,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T15:01:40Z",
-            "open_issues": 774,
+            "last_commit": "2026-11-28T21:02:42Z",
+            "open_issues": 776,
             "owner": "grafana",
             "repo": "k6",
-            "stars": 32427,
+            "stars": 32428,
             "topics": [
               "es6",
               "go",
@@ -1654,7 +1654,7 @@
             "open_issues": 7,
             "owner": "ossrs",
             "repo": "srs",
-            "stars": 29467,
+            "stars": 29470,
             "topics": [
               "ai-driven",
               "audio",
@@ -1696,7 +1696,7 @@
             "open_issues": 1,
             "owner": "dariubs",
             "repo": "GoBooks",
-            "stars": 19804,
+            "stars": 19805,
             "topics": [
               "awesome",
               "awesome-go",
@@ -1735,7 +1735,7 @@
             "open_issues": 9,
             "owner": "talkgo",
             "repo": "night",
-            "stars": 12275,
+            "stars": 12274,
             "topics": [
               "bilibili",
               "bilibili-live",
@@ -1776,7 +1776,7 @@
             "open_issues": 88,
             "owner": "dtm-labs",
             "repo": "dtm",
-            "stars": 10935,
+            "stars": 10933,
             "topics": [
               "cadence",
               "csharp",
@@ -1869,7 +1869,7 @@
             "open_issues": 41,
             "owner": "darjun",
             "repo": "go-daily-lib",
-            "stars": 5211,
+            "stars": 5212,
             "topics": []
           },
           "first_seen": "2026-08-28T06:10:14.021Z"
@@ -1890,7 +1890,7 @@
             "open_issues": 0,
             "owner": "overnote",
             "repo": "over-golang",
-            "stars": 4469,
+            "stars": 4470,
             "topics": []
           },
           "first_seen": "2026-08-28T06:10:14.021Z"
@@ -1940,7 +1940,7 @@
             "open_issues": 0,
             "owner": "llitfkitfk",
             "repo": "go-best-practice",
-            "stars": 2316,
+            "stars": 2317,
             "topics": [
               "best-practices",
               "go",
@@ -2048,7 +2048,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:58:32.565Z",
+    "last_updated": "2026-11-29T03:05:12.309Z",
     "original_repository_info": {
       "archived": false,
       "description": ":tulip: awesome awesome go, study golang from basic to proficient。Go Study Guide。从学习 Go 基础语法和高级特性，到实战项目，再到架构微服务，最后到跑路。",
